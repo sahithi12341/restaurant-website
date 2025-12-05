@@ -1,0 +1,157 @@
+.main{
+  padding:50px 50%;
+  
+  
+  height: 100vh;
+  width:100%
+}
+
+
+
+
+
+
+header{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:20px 10;
+  background-color: #ca11868c;
+
+
+}
+
+h1{
+  font-family: Arial;
+  color: #d35400;
+  align-items: center;
+  color:beige;
+  margin-left: 300px;
+
+}
+
+nav a{
+  display:inline-block;
+  margin-right:0px;
+  font-size:20px;
+  text-decoration: none;
+  color: brown;
+  font-weight: bold;
+  transition: color 0.3s;
+  margin:40px;
+}
+nav a:hover{
+  color : opacity(0.5);
+
+}
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;    /* Stack logo & nav vertically */
+    align-items: flex-start;   /* Align to left */
+  }
+  nav a {
+    margin: 5px 0;             /* Space between links vertically */
+  }
+}
+
+/* About Section */
+#about {
+  padding:50px 10%;              
+  background-color: #ca11868c;          /* Light cream background */
+  text-align: center;                  /* Center the heading and paragraph */
+}
+
+#about h2 {
+  font-size: 30px;                     /* Heading size */
+  color: #d35400;                      /* Orange heading to match theme */
+  margin-bottom: 20px;                 /* Space below heading */
+}
+
+#about p {
+  font-size: 18px;                     /* Paragraph size */
+  color: #333;                         /* Dark text for readability */
+  line-height: 1.6;                     /* Space between lines */
+  max-width: 800px;                    /* Limit width for easier reading */
+  margin: 0 auto;                      /* Center paragraph */
+  text-align: justify;                 /* Make text aligned neatly on both sides */
+}
+
+
+
+#menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+/* Menu Section */
+#menu {
+  padding: 50px 10%;                  /* Space around section */
+  background-color: #fff3e0;          /* Light orange background */
+  text-align: center;
+}
+
+#menu h2 {
+  font-size: 30px;
+  color: #d35400;
+  margin-bottom: 30px;
+}
+
+.menu-section {
+  border: 1px solid #ddd;             /* Light border around each category */
+  border-radius: 10px;                /* Rounded corners */
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #ca11868c;           /* White card background */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Shadow for depth */
+  transition: transform 0.3s;
+}
+
+.menu-section:hover {
+  transform: translateY(-5px);        /* Lift effect on hover */
+}
+
+.menu-section h3 {
+  color: #e67e22;                     /* Orange headings */
+  margin-bottom: 15px;
+}
+
+.menu-section ul {
+  list-style-type: none;               /* Remove default bullets */
+  padding: 0;
+}
+
+.menu-section li {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;                  /* Space between items */
+}
+/* Contact Section */
+#contact {
+  padding: 50px 10%;
+  background-color: #ca11868c;           /* Light orange background */
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 28px;
+  color: #d35400;
+  margin-bottom: 20px;
+}
+
+#contact p, #contact a {
+  font-size: 18px;
+  color: #333;
+  display: block;                       /* Each info on a new line */
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  color: #e67e22;                       /* Change color on hover */
+}
+
+footer{
+  text-align: center;
+  color: black;
+  padding:15px;
+}
